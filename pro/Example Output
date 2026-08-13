@@ -1,0 +1,11 @@
+===== REMOVE DUPLICATE ELEMENTS =====
+
+Enter number of elements: 8
+Enter the elements:
+10 20 10 30 20 40 30 50
+
+Original Array:
+[10, 20, 10, 30, 20, 40, 30, 50]
+
+Array after removing duplicates:
+[10, 20, 30, 40, 50]
